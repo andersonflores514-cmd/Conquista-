@@ -1,0 +1,8 @@
+{
+  "appId": "com.manada.conquista",
+  "appName": "Conquista",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}
